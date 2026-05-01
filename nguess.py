@@ -1,11 +1,15 @@
 import random
-
-guess = int(input('guess='))
-print('Your guess is', guess)
+x=1
 answer = random.randint(1, 100)
-if guess == answer :
-    print('Good guess')
-elif guess < answer:
-    print('Too low')
-else:
-    print('Too high')
+while x<10:
+    guess = int(input('guess='))
+    print('Your guess is',guess)
+    if guess == answer :
+        print('Good guess')
+        break
+    elif guess < answer:
+        print('Too low')
+        continue
+    else:
+        print('Too high')
+        continue
